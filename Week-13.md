@@ -1,6 +1,7 @@
 ### Číselné bludisko.
 
 `{{2,4,4,3,3},`
+
 ` {2,3,3,2,3},`
 
 `{3,2,3,1,3},`
@@ -13,28 +14,28 @@ Zoznam súradníc riešenia: [4,4] [1,4] [1,1] [1,3] [2,3] [2,0] [0,0]  (od konc
 
 ### Bludisko s 3 lampami:
 
-`A..#.##
+`A..#.##`
 
-.#.#...
+`.#.#...`
 
-.....#B
+`.....#B`
 
-#.##.#.
+`#.##.#.`
 
-.....#.
+`.....#.`
 
-.#C.##.`
+`.#C.##.`
 
 Výstup: (hľadal som taký bod, ktorý má od všetkých troch lámp najmenši súčet vzdialeností, a vzdialenosti sú počítané pomocou BFS)
 
-`A..#.##
+`A..#.##`
 
-o#.#ooo
+`o#.#ooo`
 
-ooooo#B
+`ooooo#B`
 
-#o##.#.
+`#o##.#.`
 
-.oo..#.
+`.oo..#.`
 
-.#C.##.`
+`.#C.##.`
