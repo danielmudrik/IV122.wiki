@@ -3,7 +3,9 @@ Náhody/nenáhody, pravdepodobnosť.
 Výstup CV9.java:
 10000 iterácií Monty Hall problému
 `Wins by staying: 3281, 32.81%
+
 Wins by switching: 6719, 67.19%
+
 Wins by random choice: 5020, 50.2%`
 
 Podozrivo rovnaký počet všetkých čísel, málokedy ide to isté číslo po sebe
