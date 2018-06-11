@@ -92,8 +92,7 @@ Páry 1-6, 2-5, 3-4, 4-1, 5-3, 6-2 -> 1 6 2 5 3 4, zrejme sa často opakuje tát
 
 6: 859, [33, 557, 51, 41, 118, 59]`
 
-5 a 6 sa vyskytujú menej často, a taktiež páry 1-1,3-5,4-4,5-3,5-5,6-2
-Možno sa opakuje postupnosť 5-2-1-4
+5 a 6 sa vyskytujú menej často, a taktiež páry 1-1,3-5,4-4,5-3,5-5,6-2; možno sa opakuje postupnosť 5-2-1-4
 
 `random6.txt
 
@@ -126,7 +125,9 @@ Opäť vyzerá náhodne
 6: 830, [141, 135, 136, 139, 138, 141]`
 
 Distribúcia pre kocku kA má strednú hodnotu v 4.3
+
 Pri náhodnom výbere v každom hode je stredná hodnota 3.5, čo je rovnaké ako férová kocka
+
 Pri náhodnom výbere na všetky hody kolíše distribúcia, stredné hodnoty 2.7 a 4.3
 
 `-- 10 trials --
