@@ -124,6 +124,8 @@ Opäť vyzerá náhodne
 
 6: 830, [141, 135, 136, 139, 138, 141]`
 
+------------------------------------------
+
 Distribúcia pre kocku kA má strednú hodnotu v 4.3
 
 Pri náhodnom výbere v každom hode je stredná hodnota 3.5, čo je rovnaké ako férová kocka
@@ -136,6 +138,8 @@ Weighted die #1: [4.215, 4.376, 4.311, 4.331, 4.255, 4.347, 4.363, 4.29, 4.271, 
 Random die per throw: [3.577, 3.455, 3.473, 3.476, 3.562, 3.473, 3.527, 3.515, 3.534, 3.441], avg: 3.5033000000000003
 
 Random die per trial: [4.336, 2.752, 2.688, 2.791, 4.334, 2.686, 4.315, 2.618, 2.635, 4.262], avg: 3.3417000000000003`
+
+------------------------------------------
 
 Bayesova veta, a simulácie (simulovalo sa až kým nepadlo na 300 normálnych kockách X-krát 6)
 
