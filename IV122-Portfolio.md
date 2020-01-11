@@ -1,12 +1,12 @@
 ## Evaluácia
 
-## Slabé stránky:
+# Slabé stránky:
 
 * L-systémy
 * MRCM
 * Centrálna limitná veta
 
-## Silné stránky:
+# Silné stránky:
 
 * Mandelbrotova množina spracovaná do videa/gif
 * RGB obrázky (Geometrie, bitmapová grafika)
